@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Fredoka One', cursive;
+  color: #333;
+}
+
+/* Custom active link style for NavLink */
+.nav-link-active {
+  @apply text-primary-600 border-b-2 border-primary-600 font-semibold;
+}

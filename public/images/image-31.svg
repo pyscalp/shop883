@@ -1,0 +1,9 @@
+<!-- public/images/sandal5.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="#60a5fa">
+  <rect x="0" y="0" width="200" height="200" fill="#eff6ff"/>
+  <path d="M100 30 C160 30, 170 80, 170 110 C170 140, 160 170, 100 170 C40 170, 30 140, 30 110 C30 80, 40 30, 100 30 Z" fill="#60a5fa"/>
+  <circle cx="80" cy="80" r="15" fill="#3b82f6"/>
+  <circle cx="120" cy="80" r="15" fill="#3b82f6"/>
+  <circle cx="100" cy="120" r="15" fill="#3b82f6"/>
+  <text x="100" y="105" font-family="Arial" font-size="20" fill="white" text-anchor="middle">Sandal 5</text>
+</svg>
